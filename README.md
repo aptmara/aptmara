@@ -1,247 +1,45 @@
-<p align="center">
-  <img
-    src="./profile-card.png"
-    alt="APTMA"
-    height="200"
-  >
-  &nbsp;&nbsp;
-  <a href="https://github.com/SAWARATSUKI/KawaiiLogos">
-    <img
-      src="https://raw.githubusercontent.com/SAWARATSUKI/KawaiiLogos/main/IamSeries/webp/IamProgrammer!.webp"
-      alt="私はプログラマー"
-      height="200"
-    >
-  </a>
-</p>
+<a href="https://portfolio.aptmaserver.uk/"><img src="./images/header.svg" width="100%" alt="ゲーム基盤と手触りを実装する — aptma"></a>
 
-<p align="center">
-  <sub>
-    「私はプログラマー」:
-    <a href="https://github.com/SAWARATSUKI/KawaiiLogos/tree/main/IamSeries/webp">
-      SAWARATSUKI / KawaiiLogos
-    </a>
-  </sub>
-</p>
+C++ / C# を軸に、ゲームと開発支援ツールを作っています。低レイヤーの処理を扱いやすく整え、チームで進めやすい形に落とし込みます。
 
-<h1 align="center">aptmara</h1>
+**[ポートフォリオを見る →](https://portfolio.aptmaserver.uk/)**　／　Mail: [github@ganba.ro](mailto:github@ganba.ro)
 
-<p align="center">
-  <strong>Game Programmer / C++ / C# / Unity</strong>
-</p>
+## 代表作品
 
-<p align="center">
-  ゲームプログラミングを中心に、ゲームシステムやWindows向けツールを開発しています。<br>
-  ECSなどの設計検証、開発支援ツール、ブラウザ拡張なども制作しています。
-</p>
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://portfolio.aptmaserver.uk/pages/01-game-engine-graphics#wiki-golf"><img src="./images/wikigolf.webp" width="100%" alt="WikiGOLFのプレイ画面"></a></td>
+<td width="33%" valign="top"><a href="https://portfolio.aptmaserver.uk/pages/01-game-engine-graphics#flip-escape"><img src="./images/flipescape.webp" width="100%" alt="フリップエスケイプのメインビジュアル"></a></td>
+<td width="33%" valign="top"><a href="https://portfolio.aptmaserver.uk/pages/01-game-engine-graphics#slinky"><img src="./images/slinky.webp" width="100%" alt="SLINKYのプレイ画面"></a></td>
+</tr>
+<tr>
+<td valign="top"><b>WikiGOLF</b><br>Wikipediaの記事が、そのままゴルフコースになります。<br><sub>個人開発 / C++20 / DirectX 11 / 自作ECS</sub><br><a href="https://github.com/aptmara/WikiGOLF">コード</a></td>
+<td valign="top"><b>フリップエスケイプ</b><br>12人で作った3Dアクション。土台づくりと進め方を担当しました。<br><sub>リードプログラマー / C++17 / DirectX 11</sub><br><a href="https://github.com/aptma-sHEWTeam/HEW_ECS">コード</a></td>
+<td valign="top"><b>SLINKY</b><br>スリンキーで終わらない階段を下ります。<b>UE5ぷちコン 技術賞</b>。<br><sub>個人開発 / Unreal Engine 5.8 / C++</sub><br><a href="https://github.com/aptmara/Slinky">コード</a></td>
+</tr>
+</table>
 
-<p align="center">
-  <a href="https://portfolio.aptmaserver.uk/">Portfolio</a> |
-  <a href="mailto:github@ganba.ro">github@ganba.ro</a>
-</p>
+## ほかの作品
 
----
+**ゲーム（Unity）**
 
-## About
+- [ドロップロップ](https://github.com/aptmara/CreatorKousien) — 集めて、ためて、敵に叩き込む3Dアクション（チーム・開発中）
+- [コレクライト](https://github.com/aptmara/UnityJam) — ライトを頼りに財宝を集めて脱出する探索アクション（チーム）
+- [そろそろ帰ろう](https://portfolio.aptmaserver.uk/pages/02-game-logic-architecture#sorosoro) — スマホを持って本当に振り返って撮る、Android向けホラーゲーム（CyberAgent 開発実習・チーム）
+- [ONE MORE PLANK](https://github.com/aptmara/ONRY_JAM) — 板1枚で10部屋を駆け抜けるタイムアタック
 
-- **Main:** C++ / C# / Unity / .NET
-- **Game Development:** Game Programming / ECS / Game Architecture
-- **Application:** Windows Application Development
-- **Other:** Python / TypeScript / JavaScript
-- **Tools:** Visual Studio / Git / GitHub / Windows
+**ツール・Web**
 
----
+- [DesktopOrganizer](https://github.com/aptmara/DesktopOrganizer) — デスクトップに、アイコンをまとめる「棚」を置けるツール（C# / WPF）
+- [GitPR Fluent](https://github.com/aptmara/GitTooljp) — コミットからPR作成まで事故なく進められるGitクライアント（C# / WPF）
+- [SimpleZipper](https://github.com/aptmara/SimpleZipper) — 失敗したときに、次にすることが分かるZIPツール（C# / WinForms）
+- [DownloadEx](https://github.com/aptmara/downloadEx) — ダウンロードしたファイルを自動で振り分けるChrome拡張
+- [boyscout-tajimi](https://github.com/aptmara/boyscout-tajimi) — 実在団体の公式サイトと更新の仕組み（Node.js・運用中）
 
-## Featured Projects
+## 実績
 
-<p align="center">
-
-<a href="https://github.com/aptmara/DesktopOrganizer">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="./profile/desktop-organizer-dark.svg"
-    >
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="./profile/desktop-organizer-light.svg"
-    >
-    <img
-      src="./profile/desktop-organizer-light.svg"
-      width="48%"
-      alt="DesktopOrganizer"
-    >
-  </picture>
-</a>
-
-<a href="https://github.com/aptmara/GitTooljp">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="./profile/gittooljp-dark.svg"
-    >
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="./profile/gittooljp-light.svg"
-    >
-    <img
-      src="./profile/gittooljp-light.svg"
-      width="48%"
-      alt="GitTooljp"
-    >
-  </picture>
-</a>
-
-</p>
-
-<p align="center">
-
-<a href="https://github.com/aptmara/SimpleZipper">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="./profile/simplezipper-dark.svg"
-    >
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="./profile/simplezipper-light.svg"
-    >
-    <img
-      src="./profile/simplezipper-light.svg"
-      width="48%"
-      alt="SimpleZipper"
-    >
-  </picture>
-</a>
-
-<a href="https://github.com/aptmara/ECS_BACE">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="./profile/ecs-bace-dark.svg"
-    >
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="./profile/ecs-bace-light.svg"
-    >
-    <img
-      src="./profile/ecs-bace-light.svg"
-      width="48%"
-      alt="ECS_BACE"
-    >
-  </picture>
-</a>
-
-</p>
-
-### Other Projects
-
-- [downloadEx](https://github.com/aptmara/downloadEx) — JavaScript / Browser Extension
-- [boyscout-tajimi](https://github.com/aptmara/boyscout-tajimi) — JavaScript / Web
-
----
-
-## GitHub Activity
-
-### Stats
-
-<p align="center">
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="./profile/stats-dark.svg"
-  >
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="./profile/stats-light.svg"
-  >
-  <img
-    src="./profile/stats-light.svg"
-    height="170"
-    alt="GitHub Stats"
-  >
-</picture>
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="./profile/languages-dark.svg"
-  >
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="./profile/languages-light.svg"
-  >
-  <img
-    src="./profile/languages-light.svg"
-    height="170"
-    alt="Top Languages"
-  >
-</picture>
-
-</p>
-
-### Trophies
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="./profile/trophy-dark.svg"
-    >
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="./profile/trophy-light.svg"
-    >
-    <img
-      src="./profile/trophy-light.svg"
-      width="100%"
-      alt="GitHub Trophies"
-    >
-  </picture>
-</p>
-
-### Development Metrics
-
-<p align="center">
-  <img
-    src="./github-metrics.svg"
-    width="100%"
-    alt="Development Metrics"
-  >
-</p>
-
-### Recent Activity
-
-<!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [aptmara/boyscout-tajimi](https://github.com/aptmara/boyscout-tajimi)<br>
-2. ⬆️ Pushed undefined commit(s) to [aptmara/boyscout-tajimi](https://github.com/aptmara/boyscout-tajimi)<br>
-3. ⬆️ Pushed undefined commit(s) to [aptmara/boyscout-tajimi](https://github.com/aptmara/boyscout-tajimi)<br>
-4. ⬆️ Pushed undefined commit(s) to [aptmara/boyscout-tajimi](https://github.com/aptmara/boyscout-tajimi)<br>
-5. ⬆️ Pushed undefined commit(s) to [aptmara/boyscout-tajimi](https://github.com/aptmara/boyscout-tajimi)<br>
-<!--RECENT_ACTIVITY:end-->
-
-<!--RECENT_ACTIVITY:last_update-->
-Last Updated: Thursday, December 24th, 2026, 4:29:40 AM
-<!--RECENT_ACTIVITY:last_update_end-->
-
----
-
-## Contributions
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="./profile/github-contribution-grid-snake-dark.svg"
-    >
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="./profile/github-contribution-grid-snake.svg"
-    >
-    <img
-      src="./profile/github-contribution-grid-snake.svg"
-      width="100%"
-      alt="Contribution Snake"
-    >
-  </picture>
-</p>
+| 時期 | 内容 |
+| --- | --- |
+| 2026.10 | [第26回UE5ぷちコン](https://historia.co.jp/archives/67451/) 技術賞（SLINKY、応募377作品） |
+| 2026.03 | ゲームフリーク・プログラミングチャレンジ 12位（660人中） |
+| 2025.12 | 応用情報技術者 |

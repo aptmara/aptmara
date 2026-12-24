@@ -2,15 +2,20 @@ $ErrorActionPreference = "Stop"
 
 $root = Split-Path -Parent $PSScriptRoot
 $readmePath = Join-Path $root "README.md"
-$headerPath = Join-Path $root "assets\\header.svg"
+$headerPath = Join-Path $root "images/header.svg"
 
 $requiredRepos = @(
+    "WikiGOLF",
+    "HEW_ECS",
+    "Slinky",
+    "CreatorKousien",
+    "UnityJam",
+    "ONRY_JAM",
     "DesktopOrganizer",
     "GitTooljp",
     "SimpleZipper",
     "downloadEx",
-    "boyscout-tajimi",
-    "ECS_BACE"
+    "boyscout-tajimi"
 )
 
 if (-not (Test-Path $readmePath)) {
@@ -23,12 +28,20 @@ if (-not (Test-Path $headerPath)) {
 
 $readme = Get-Content -Raw -Encoding UTF8 $readmePath
 
-if ($readme -notmatch "\./profile-card\.png") {
-    throw "README does not reference ./profile-card.png"
+$images = [Regex]::Matches($readme, 'src="\./([^"]+)"') | ForEach-Object { $_.Groups[1].Value }
+
+if ($images -notcontains "images/header.svg") {
+    throw "README does not reference ./images/header.svg"
+}
+
+foreach ($image in $images) {
+    if (-not (Test-Path (Join-Path $root $image))) {
+        throw "README references a missing image: $image"
+    }
 }
 
 foreach ($repo in $requiredRepos) {
-    if ($readme -notmatch [Regex]::Escape($repo)) {
+    if ($readme -notmatch ("github\.com/[^/]+/" + [Regex]::Escape($repo))) {
         throw "README is missing required repository reference: $repo"
     }
 }
